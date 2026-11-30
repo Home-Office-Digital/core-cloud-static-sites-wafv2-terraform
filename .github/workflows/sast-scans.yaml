@@ -22,11 +22,11 @@ permissions:
 
 jobs:
   checkov-scan:
-    uses:  Home-Office-Digital/core-cloud-workflow-checkov-sast-scan/.github/workflows/checkov-scan-tfplan.yaml@d3cf1778ade96272716e29f673bfb10666ad5f5c # 1.5.0
+    uses:  Home-Office-Digital/core-cloud-workflow-checkov-sast-scan/.github/workflows/checkov-scan-tfplan.yaml@f784ad62383723a06856bf5fb4ef1332ca25d8dc # 1.22.3
     with:
       path: '.'
   sonarqube-scanner:
-    uses: UKHomeOffice/core-cloud-workflow-sonarqube-scan/.github/workflows/sonarqube-scan.yaml@1.1.4
+    uses: UKHomeOffice/core-cloud-workflow-sonarqube-scan/.github/workflows/sonarqube-scan.yaml@1.1.7
     secrets:
       sonar_token: ${{ secrets.sonar_token }}
       sonar_host_url: ${{ secrets.sonar_host_url }}
